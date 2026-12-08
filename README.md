@@ -2,6 +2,9 @@
 
 [![Live Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-mankar.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/ayushmankar01)
+## Portfolio Preview
+
+[![Portfolio Preview](./portfolio-preview.png)](https://ayush-mankar.vercel.app/)
 
 ## Overview
 
